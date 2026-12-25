@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/rj3005006-ui/DSA/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/rj3005006-ui/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/rj3005006-ui/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/rj3005006-ui/DSA/tree/master/0876-middle-of-the-linked-list) |
@@ -60,10 +61,23 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/rj3005006-ui/DSA/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rj3005006-ui/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/rj3005006-ui/DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rj3005006-ui/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Sorting
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/rj3005006-ui/DSA/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/rj3005006-ui/DSA/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/rj3005006-ui/DSA/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
