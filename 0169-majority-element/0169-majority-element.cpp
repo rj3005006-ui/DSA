@@ -4,7 +4,7 @@ public:
         int cnt=0;
         int el;
 
-        for( int i=0;i<nums.size();i++){
+        for( int i=0;i<nums.size();i++){  //checks for candidate element
             if(cnt==0){
                 cnt++;
                 el=nums[i];
@@ -17,7 +17,7 @@ public:
             }
         }
         int cnt1=0;
-        for(int i=0;i<nums.size();i++){
+        for(int i=0;i<nums.size();i++){  // verifies the candidate element
             if(nums[i]==el)
                 cnt1++;
             
