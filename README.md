@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/rj3005006-ui/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/rj3005006-ui/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/rj3005006-ui/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/rj3005006-ui/DSA/tree/master/0169-majority-element) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/rj3005006-ui/DSA/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/rj3005006-ui/DSA/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rj3005006-ui/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/rj3005006-ui/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/rj3005006-ui/DSA/tree/master/0169-majority-element) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/rj3005006-ui/DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/rj3005006-ui/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -104,4 +106,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/rj3005006-ui/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/rj3005006-ui/DSA/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
