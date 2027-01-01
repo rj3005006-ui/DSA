@@ -1,0 +1,6 @@
+# Write your MySQL query statement below
+select employees.name,
+       EmployeeUNI.unique_id
+from employees
+left join  EmployeeUNI
+on employees.id=EmployeeUNI.id;
